@@ -1,0 +1,11 @@
+﻿<Window x:Class="RadioFinal.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Радио" Height="250" Width="450">
+    <StackPanel Margin="10">
+        <TextBox Name="urlBox" Margin="5" Height="30" Text="http://stream.radioparadise.com/mp3-128"/>
+        <Button Name="playBtn" Content="Play" Height="40" Margin="5" Click="playBtn_Click"/>
+        <Button Name="stopBtn" Content="Stop" Height="40" Margin="5" Click="stopBtn_Click"/>
+        <TextBlock Name="statusText" Text="Готов" Margin="5" Foreground="Green"/>
+    </StackPanel>
+</Window>
